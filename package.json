@@ -1,0 +1,10 @@
+{
+  "name": "appsec-response-lab",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=24"},
+  "scripts": {
+    "test": "node --test",
+    "start": "node src/cli.mjs"
+  }
+}
